@@ -1,0 +1,2 @@
+[2025-11-16 20:14:02] Login attempt: Role=admin, Username=admin1, Status=FAILURE
+[2025-11-16 20:14:02] Login attempt: Role=admin, Username=admin1, Status=SUCCESS
